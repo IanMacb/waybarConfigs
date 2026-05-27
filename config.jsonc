@@ -1,0 +1,182 @@
+{
+    "layer": "top",
+    "position": "top",
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/window"
+    ],
+    "modules-center": [
+        "clock#date",
+        "clock#time",
+        "clock#zone",
+        "custom/weather"
+    ],
+    "modules-right": [
+        "pulseaudio",
+        "backlight",
+        "bluetooth",
+        "network",
+        "power-profiles-daemon",
+        "battery"
+    ],
+    "backlight": {
+        "on-click": "",
+        "tooltip": false,
+        "device": "intel_backlight",
+        "format": "{icon}",
+        "format-icons": [
+            "󰃞",
+            "󰃟",
+            "󰃟",
+            "󰃟",
+            "󰃟",
+            "󰃟",
+            "󰃟",
+            "󰃟",
+            "󰃟",
+            "󰃠"
+        ]
+    },
+    "battery": {
+        // "tooltip": true,
+        "tooltip-format": "{capacity}% {time}",
+        "format": "{icon}",
+        "format-icons": {
+            "default": [
+                "󰂎",
+                "󰁺",
+                "󰁻",
+                "󰁼",
+                "󰁽",
+                "󰁾",
+                "󰁿",
+                "󰂀",
+                "󰂁",
+                "󰂂",
+                "󰁹"
+            ],
+            "charging": [
+                "󰢟",
+                "󰢜",
+                "󰂆",
+                "󰂇",
+                "󰂈",
+                "󰢝",
+                "󰂉",
+                "󰢞",
+                "󰂊",
+                "󰂋",
+                "󰂅"
+            ]
+        }
+    },
+    "clock#date": {
+        "format": "{:%A %d %b %Y}",
+        "tooltip": true,
+        "tooltip-format": "{calendar}"
+        // "on-click": ""
+    },
+    "clock#time": {
+        "interval": 1,
+        "format": "{:%H:%M:%S}",
+        "tooltip": true,
+        "tooltip-format":"{tz_list} UTC",
+        "timezones": [
+            "",
+            "UCT"
+        ]
+        // "on-click": ""
+    },
+    "clock#zone": {
+        "format": "{:%Z}",
+        "tooltip": false,
+        "actions": {
+            "on-click": "tz_up"
+        },
+        "timezones": [
+            "US/Eastern",
+            "US/Central",
+            "US/Mountain",
+            "US/Pacific"
+        ]
+    },
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "show-special": true,
+        "special-visible-only": true,
+        "format-icons": {
+            "1": "",
+            "2": "",
+            "3": "",
+            "4": "",
+            "5": ""
+        },
+        "persistent-workspaces": {
+            "*": 5
+        }
+    },
+    "hyprland/window": {
+        "format": "{class}"
+    },
+    "pulseaudio": {
+        "tooltip": false,
+        "format": "{icon}",
+        "format-muted": " ",
+        "format-icons": {
+            "default": [
+                "",
+                ""
+            ]
+        },
+        "scroll-step": 1,
+        "on-click": "pavucontrol",
+        "ignored-sinks": [
+            "Easy Effects Sink"
+        ]
+    },
+    "network": {
+        "interface": "wlp0s20f3",
+        "tooltip-format": "{essid} {frequency} {ipaddr}",
+        "on-click": "nm-connection-editor",
+        "format": "{ifname}",
+        "format-wifi": "{icon}",
+        "format-disconnected": "󰤫",
+        "format-disabled": "󰤮",
+        "format-ethernet": "{ipaddr}/{cidr} 󰊗",
+        "format-icons": {
+            "default": [
+                "󰤯",
+                "󰤟",
+                "󰤢",
+                "󰤥",
+                "󰤨"
+            ]
+        },
+        "max-length": 50
+    },
+    "bluetooth": {
+        "on-click": "blueman-manager",
+        "tooltip": "{charge}%",
+        "format-on": "",
+        "format-off": "󰂲",
+        "format-connected": "󰂱"
+    },
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "tooltip": false,
+        "format-icons": {
+            "default": "",
+            "performance": "",
+            "balanced": "",
+            "power-saver": ""
+        }
+    },
+    "custom/weather": {
+        "format": "{}",
+        "tooltip": true,
+        "return-type": "json",
+        "exec": "~/.config/waybar/scripts/weather/get_weather.rb",
+        "on-click": "~/.config/waybar/scripts/weather/get_weather.rb --next", // Cycle views
+        "interval": 900 // Every 15 minutes
+    }
+}

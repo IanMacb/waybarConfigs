@@ -1,0 +1,131 @@
+@define-color grey0 #2e3440;
+@define-color grey1 #3b4252;
+@define-color grey2 #434c5e;
+@define-color grey3 #4c566a;
+@define-color white4 #d8dee9;
+@define-color white5 #e5e9f0;
+@define-color white6 #eceff4;
+@define-color blue7 #8fbcbb;
+@define-color blue8 #88c0d0;
+@define-color blue9 #81a1c1;
+@define-color blue10 #5e81ac;
+@define-color red11 #bf616a;
+@define-color orange12 #d08770;
+@define-color yellow13 #ebcb8b;
+@define-color green14 #a3be8c;
+@define-color purple15 #b48ead;
+
+* {
+    all: unset;
+    font-family: "Iosevka Nerd Font Propo", monospace;
+}
+
+window#waybar {
+    background: shade(alpha(@grey1, 0.8), 1);
+    /* background-color: @grey0; */
+    color: @white4;
+    font-size: 20px
+}
+
+.modules-left {
+    padding: 0 10px;
+}
+
+.modules-right {
+    padding: 0 10px;
+}
+
+#workspaces {
+    min-width: 150px;
+    font-size: 2px;
+    padding: 2px 4px;
+    margin: 8px 0;
+    border-radius: 99px;
+}
+
+#workspaces button {
+    background-color: @white4;
+    color: transparent;
+    padding: 0px 3px;
+    margin: 0 4px;
+    border-radius: 99px;
+}
+
+#workspaces button.empty {
+    background-color: @grey3;
+}
+
+#workspaces button.active {
+    background-color: @white6;
+    min-width: 20px;
+    /* transition: all 200ms ease-in-out; */
+}
+
+#workspaces button.special {
+    background-color: @blue7;
+}
+
+#window,
+#clock,
+#pulseaudio,
+#backlight,
+#bluetooth,
+#network,
+#power-profiles-daemon,
+#battery {
+    margin: 0 10px;
+}
+
+#window {
+    color: @red11
+}
+
+#clock.date {
+    color: @blue9
+}
+
+#clock.time {
+    color: @blue7
+}
+
+#clock.zone {
+    color: @green14;
+    /* padding-right: 40px; */
+}
+
+#battery {
+    margin-left: 2px;
+}
+
+#power-profiles-daemon {
+    margin-right: 2px;
+    min-width: 10px;
+}
+
+#window:hover,
+#clock.date:hover,
+#clock.time:hover,
+#clock.zone:hover,
+#custom-weather:hover {
+    font-weight: 900
+}
+
+#pulseaudio:hover,
+#backlight:hover,
+#bluetooth:hover,
+#network:hover,
+#power-profiles-daemon:hover,
+#battery:hover {
+    color: @white6
+}
+
+tooltip {
+    color: @white4;
+    background-color: @grey0;
+    text-shadow: none;
+}
+
+tooltip * {
+    color: @white4;
+    text-shadow: none;
+}
