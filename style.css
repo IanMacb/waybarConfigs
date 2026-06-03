@@ -74,7 +74,10 @@ window#waybar {
 #power-profiles-daemon,
 #battery {
     margin: 0 10px;
+    min-width: 15px;
 }
+
+
 
 #window {
     color: @red11

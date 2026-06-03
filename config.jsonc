@@ -73,8 +73,8 @@
     "clock#date": {
         "format": "{:%A %d %b %Y}",
         "tooltip": true,
-        "tooltip-format": "{calendar}"
-        // "on-click": ""
+        "tooltip-format": "{calendar}",
+        "on-click": "/home/$USER/.local/bin/copyDate.sh"
     },
     "clock#time": {
         "interval": 1,
@@ -84,8 +84,8 @@
         "timezones": [
             "",
             "UCT"
-        ]
-        // "on-click": ""
+        ],
+        "on-click": ""
     },
     "clock#zone": {
         "format": "{:%Z}",
@@ -121,7 +121,7 @@
     "pulseaudio": {
         "tooltip": false,
         "format": "{icon}",
-        "format-muted": " ",
+        "format-muted": "",
         "format-icons": {
             "default": [
                 "",
@@ -135,9 +135,9 @@
         ]
     },
     "network": {
-        "interface": "wlp0s20f3",
+        "interface": "wlan0",
         "tooltip-format": "{essid} {frequency} {ipaddr}",
-        "on-click": "nm-connection-editor",
+        "on-click": "nmgui",
         "format": "{ifname}",
         "format-wifi": "{icon}",
         "format-disconnected": "󰤫",
