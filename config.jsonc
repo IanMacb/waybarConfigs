@@ -143,7 +143,7 @@
         "on-click": "",
         "on-click-middle": "",
         "on-click-right": "",
-        "title-len": 30,
+        "title-len": 20,
         "artist-len": 20
         // "player-icons": {
         //     "default": "▶"
@@ -167,6 +167,24 @@
         "format-icons": [
             "",
             "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
             ""
         ]
     },
@@ -193,13 +211,14 @@
         "tooltip": "{charge}%",
         "format-on": "",
         "format-off": "󰂲",
+        "format-disabled": "󰂲",
         "format-connected": "󰂱"
     },
     "network": {
         "interface": "wlan0",
         "tooltip-format": "{essid} {frequency} {ipaddr}",
         "on-click": "nmgui",
-        "format": "{ifname}",
+        // "format": "{ifname}",
         "format-wifi": "{icon}",
         "format-disconnected": "󰤫",
         "format-disabled": "󰤮",
